@@ -1,21 +1,19 @@
-Tudo bem pessoal! Eu sou o Marcio Alexandre
+# Olá! Eu sou o Marcio Alexandre 👋
 
-💻 Estudante de Desenvolvimento de Sistemas na ETEC Basilides de Godoy
+Sou estudante de Desenvolvimento de Sistemas na **ETEC Basilides de Godoy** e utilizo este perfil para compartilhar meus projetos, registrar minha evolução e aprender novas tecnologias.
 
-## 🚀 Tecnologias
+## 💻 Tecnologias
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,html,css,javascript,dart,flutter,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,javascript" />
 </p>
 
 ## 📚 Atualmente estudando
 
-- Flutter
-- Dart
-- Git
-- GitHub
-- JavaScript
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=dart,flutter,git,github" />
+</p>
 
-##🎯 Objetivo
+## 🎯 Objetivo
 
-Construir uma carreira na área de tecnologia, desenvolvendo soluções úteis e aprimorando minhas habilidades como programador.
+Construir uma carreira na área de tecnologia, desenvolvendo soluções úteis, aprendendo continuamente e evoluindo como desenvolvedor por meio de projetos e novos desafios.
