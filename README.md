@@ -17,6 +17,6 @@
 - Git
 - GitHub
 
-## 🎯 Objetivo
+##🎯 Objetivo
 
-Me tornar desenvolvedor Mobile e criar aplicativos e jogos.
+Construir uma carreira na área de tecnologia, desenvolvendo soluções úteis e aprimorando minhas habilidades como programador.
