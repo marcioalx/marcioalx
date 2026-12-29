@@ -30,7 +30,7 @@ Este GitHub é onde compartilho um pouco do que construo, estudo e descubro dura
 
 ## 🚀 Projetos em destaque
 
-**[MarketControl](https://github.com/marcioalx/MarketControl_PROJECT)**
+**[MarketControl]**
 
 Sistema de gerenciamento de estoque desenvolvido com HTML, CSS e JavaScript. Um projeto prático que reúne gerenciamento de produtos, movimentações de estoque, relatórios, notificações e armazenamento local.
 
