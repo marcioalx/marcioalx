@@ -28,12 +28,6 @@ Este GitHub é onde compartilho um pouco do que construo, estudo e descubro dura
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
-## 🚀 Projetos em destaque
-
-**[MarketControl]**
-
-Sistema de gerenciamento de estoque desenvolvido com HTML, CSS e JavaScript. Um projeto prático que reúne gerenciamento de produtos, movimentações de estoque, relatórios, notificações e armazenamento local.
-
 ## 🌎 A little about me
 
 I'm a Systems Development student at ETEC Basilides de Godoy, interested in web development and building practical software projects.
